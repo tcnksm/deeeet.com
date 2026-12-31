@@ -12,7 +12,7 @@ export default function Page() {
           deeeet
         </a>{" "}
         on the social media, a Software Engineer living in Tokyo, Japan 🗼 I'm
-        currently CTO Japan Business at Mercari, leading global expansion team.
+        currently CTO Japan Business at Mercari, leading AI native transformation and global expansion team.
         Prior to this, I was a Director of Engineering at Mercari, leading{" "}
         <a
           href="https://speakerdeck.com/tcnksm/platform-engineering-at-mercari-platform-engineering-kaigi-2024"

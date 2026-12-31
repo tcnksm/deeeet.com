@@ -34,7 +34,7 @@ export const metadata: Metadata = {
         url: `${baseUrl}/og?title=${encodeURIComponent(
           "Taichi Nakashima"
         )}&summary=${encodeURIComponent(
-          "Software Engineer living in Tokyo, Japan. CTO Japan Business at Mercari, leading global expansion team."
+          "Software Engineer living in Tokyo, Japan. CTO Japan Business at Mercari, leading AI native transformation and global expansion team."
         )}`,
         width: 1200,
         height: 630,
@@ -50,7 +50,7 @@ export const metadata: Metadata = {
       `${baseUrl}/og?title=${encodeURIComponent(
         "Taichi Nakashima"
       )}&summary=${encodeURIComponent(
-        "Software Engineer living in Tokyo, Japan. CTO Japan Business at Mercari, leading global expansion team."
+        "Software Engineer living in Tokyo, Japan. CTO Japan Business at Mercari, leading AI native transformation and global expansion team."
       )}`,
     ],
   },
